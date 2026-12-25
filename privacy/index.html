@@ -70,7 +70,7 @@
   <!-- ===================== FRENCH ===================== -->
   <div data-lang="fr">
     <h1>Politique de confidentialité</h1>
-    <p class="date">Dernière mise à jour : 25 décembre 2026 · Version 2.8.1 (iOS + Web)</p>
+    <p class="date">Dernière mise à jour : 25 décembre 2026 · Version 2.8.2 (iOS + Web)</p>
 
     <p>
       PowerQuest (« l'Application », « le Service ») est une application de suivi
@@ -281,7 +281,7 @@
           <ul>
             <li>à chaque ouverture de l'application ou retour dans celle-ci, une vérification de la version minimale auprès de notre serveur (hébergé par Supabase) ;</li>
             <li>vers Sentry, notre outil de supervision : des informations de bon fonctionnement (sessions d'utilisation, mesures de performance sur environ un écran ou une action sur cinq, rapports en cas d'erreur ou de plantage), avec le type d'appareil, les versions d'iOS et de l'application et les dernières actions techniques. Elles ne portent pas d'identifiant de compte, mais un <strong>identifiant technique aléatoire</strong> enregistré sur votre iPhone et propre à cette installation. Si vous créez ensuite un compte, ce même identifiant peut relier ces données à votre compte chez Sentry ;</li>
-            <li><strong>mesure d'audience de l'essai</strong> : à cinq étapes (début de l'essai, fin de l'onboarding, séance lancée, séance terminée, demande de compte affichée), l'application demande à notre serveur d'ajouter 1 à un compteur commun du jour. Cet envoi ne contient ni identifiant, ni prénom, ni contenu de séance, et rien n'est enregistré sur votre iPhone pour cette mesure, hormis votre choix si vous vous y opposez. Votre adresse IP n'est pas enregistrée avec ces compteurs. Nous ne voyons que des totaux, jamais de parcours individuel. Pour vous y opposer : onglet Profil → « Ne pas compter mon essai » ; ce choix vaut pour les étapes suivantes.</li>
+            <li><strong>mesure d'audience de l'essai</strong> : à onze étapes au plus (début de l'essai, rôle choisi, sport choisi, cases de l'accueil cochées, fin de l'onboarding, séance ouverte, séance lancée, première série validée, séance quittée, séance terminée, demande de compte affichée ; cinq seulement jusqu'à la version 2.71 de l'application), l'application demande à notre serveur d'ajouter 1 à un compteur commun du jour. Cet envoi ne contient ni identifiant, ni prénom, ni contenu de séance, et rien n'est enregistré sur votre iPhone pour cette mesure, hormis votre choix si vous vous y opposez. Votre adresse IP n'est pas enregistrée avec ces compteurs. Nous ne voyons que des totaux, jamais de parcours individuel. Pour vous y opposer : onglet Profil → « Ne pas compter mon essai » ; ce choix vaut pour les étapes suivantes.</li>
           </ul>
           Ces échanges utilisent nécessairement l'adresse IP de votre appareil et peuvent figurer dans les journaux techniques de ces prestataires.
         </li>
@@ -300,6 +300,12 @@
         vous créiez un compte : ils y sont alors enregistrés puis effacés du navigateur. Sinon, ils y restent jusqu'à
         ce que vous effaciez les données du site. Trois étapes (séance lancée, séance terminée, compte créé) ajoutent
         1 à un compteur commun du jour, <strong>sans aucun identifiant</strong> ; nous ne voyons que des totaux.
+      </p>
+      <p>
+        Même compteur pour les pages destinées aux coachs : l'outil « Créer une séance » (ouvert, exercice ajouté,
+        boutons vus, aperçu, impression, envoi, lien créé) et la page d'exemple (ouverte, séance lancée, séance
+        finie, « Créer ma séance »). Pour ne pas compter deux fois la même visite, l'onglet retient les étapes déjà
+        comptées (<code>pq_outil_compte</code>) jusqu'à sa fermeture.
       </p>
     </section>
 
@@ -531,6 +537,11 @@
         notifiées dans l'app <strong>au moins 30 jours avant leur entrée en vigueur</strong>.
       </p>
       <p>
+        <strong>Version 2.8.2 (25 décembre 2026)</strong> : liste complète des étapes comptées pendant
+        l'essai sans compte et sur les pages du site destinées aux coachs. Ce sont toujours des totaux,
+        sans identifiant.
+      </p>
+      <p>
         <strong>Version 2.8.1 (25 décembre 2026)</strong> : vos calories ne sont plus visibles par vos
         amis ni par les membres d'un groupe, sur aucune séance publiée, anciennes comprises.
       </p>
@@ -579,7 +590,7 @@
   <!-- ===================== ENGLISH ===================== -->
   <div data-lang="en">
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: December 25, 2026 · Version 2.8.1 (iOS + Web)</p>
+    <p class="date">Last updated: December 25, 2026 · Version 2.8.2 (iOS + Web)</p>
 
     <p>
       PowerQuest ("the App", "the Service") is a training-tracking application available on
@@ -771,7 +782,7 @@
           <ul>
             <li>each time the app is opened or resumed, a minimum-version check with our server (hosted by Supabase);</li>
             <li>to Sentry, our monitoring tool: operating information (usage sessions, performance measurements on about one screen or action in five, error or crash reports), with device type, iOS and app versions and recent technical actions. It carries no account identifier, but a <strong>random technical identifier</strong> stored on your iPhone and specific to this installation. If you then create an account, this identifier may link this data to your account at Sentry;</li>
-            <li><strong>trial audience measurement</strong>: at five steps (trial started, onboarding finished, workout started, workout finished, account request shown), the app asks our server to add 1 to a shared daily counter. This contains no identifier, name or workout content, and nothing is stored on your iPhone for this measurement, except your choice if you object. Your IP address is not recorded with these counters. We only see totals, never an individual journey. To object: Profile tab → "Don't count my trial"; this applies to the following steps.</li>
+            <li><strong>trial audience measurement</strong>: at up to eleven steps (trial started, role chosen, sport chosen, welcome boxes ticked, onboarding finished, workout opened, workout started, first set logged, workout left, workout finished, account request shown; only five up to app version 2.71), the app asks our server to add 1 to a shared daily counter. This contains no identifier, name or workout content, and nothing is stored on your iPhone for this measurement, except your choice if you object. Your IP address is not recorded with these counters. We only see totals, never an individual journey. To object: Profile tab → "Don't count my trial"; this applies to the following steps.</li>
           </ul>
           These exchanges necessarily use your device's IP address and may appear in these providers' technical logs.
         </li>
@@ -790,6 +801,12 @@
         to it and erased from the browser. Otherwise they stay until you clear the site's data. Three steps (workout
         started, workout completed, account created) add 1 to a shared daily counter, <strong>with no identifier</strong>;
         we only see totals.
+      </p>
+      <p>
+        The same counter is used on the pages made for coaches: the "Create a workout" tool (opened, exercise added,
+        buttons seen, preview, print, send, link created) and the example page (opened, workout started, workout
+        finished, "Create my workout"). To avoid counting the same visit twice, the tab remembers the steps already
+        counted (<code>pq_outil_compte</code>) until it is closed.
       </p>
     </section>
 
@@ -1015,6 +1032,11 @@
       <p>
         This policy may be updated. Significant changes will be notified inside the app
         <strong>at least 30 days before they take effect</strong>.
+      </p>
+      <p>
+        <strong>Version 2.8.2 (December 25, 2026)</strong>: full list of the steps counted during the
+        trial without an account and on the website pages made for coaches. These are still totals, with
+        no identifier.
       </p>
       <p>
         <strong>Version 2.8.1 (December 25, 2026)</strong>: your calories are no longer visible to your

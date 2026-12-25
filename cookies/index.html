@@ -68,7 +68,7 @@
   <!-- ===================== FRENCH ===================== -->
   <div data-lang="fr">
     <h1>Politique cookies et stockage local</h1>
-    <p class="date">Dernière mise à jour : 19 décembre 2026</p>
+    <p class="date">Dernière mise à jour : 25 décembre 2026</p>
 
     <p>
       Cette page décrit les traceurs utilisés par l'<strong>application web</strong> PowerQuest.
@@ -88,10 +88,13 @@
         <tr><td><code>pq_ad_consent</code></td><td>Stockage local</td><td>Mémoriser ton choix publicitaire</td><td>Jusqu'au retrait</td></tr>
         <tr><td><code>pq_legalConsentAt</code></td><td>Stockage local</td><td>Preuve du consentement légal (âge, santé)</td><td>Jusqu'à suppression du compte</td></tr>
         <tr><td><code>pq_essai_web</code></td><td>Stockage local</td><td>Garder la séance d'essai faite sans compte sur le site (programme, planning, charges, séance) jusqu'à la création du compte, puis l'effacer</td><td>Jusqu'à la création du compte ou l'effacement des données du site</td></tr>
+        <tr><td><code>pq_outil_seance</code></td><td>Stockage local</td><td>Garder la séance préparée avec l'outil « Créer une séance », même sans compte, jusqu'à son envoi</td><td>Jusqu'à l'envoi ou l'effacement des données du site</td></tr>
+        <tr><td><code>pq_outil_compte</code></td><td>Stockage de session</td><td>Ne pas compter deux fois la même visite des pages destinées aux coachs (compteurs communs, sans identifiant)</td><td>Jusqu'à la fermeture de l'onglet</td></tr>
         <tr><td><code>pq_plan_course_a_importer</code></td><td>Stockage de session</td><td>Retrouver le plan de course daté choisi sur le site pendant la création du compte</td><td>Jusqu'à la fin de l'import ou la fermeture de l'onglet</td></tr>
         <tr><td><code>pq_onboardingDone</code></td><td>Stockage local</td><td>Ne pas réafficher l'écran de bienvenue</td><td>Persistant</td></tr>
         <tr><td><code>pq_avertissementSecuriteVu</code>, <code>pq_avertissementSecuriteAReporter</code></td><td>Stockage local</td><td>Ne pas réafficher l'avertissement santé une fois accepté (et l'afficher avant la première séance d'un compte créé comme coach)</td><td>Persistant</td></tr>
         <tr><td><code>pq_adFreeCached</code></td><td>Stockage local</td><td>Mémoriser ton statut « sans pub » (abonné) pour ne charger aucune pub dès l'ouverture</td><td>Tant que tu es connecté</td></tr>
+        <tr><td>Autres réglages <code>pq_…</code> (thème, langue, unité de poids, mode d'affichage, aides déjà vues, séance en cours)</td><td>Stockage local ou de session</td><td>Retrouver tes réglages et ta séance en cours, ne pas remontrer une aide fermée</td><td>Persistant ou jusqu'à la fermeture de l'onglet</td></tr>
         <tr><td><code>pq_outbox_v1…</code></td><td>Stockage local</td><td>Sauvegarder hors-ligne tes séances terminées en attendant leur synchronisation</td><td>Jusqu'à synchronisation</td></tr>
         <tr><td><code>pq_readCache…</code></td><td>Stockage local</td><td>Afficher tes données plus vite (cache de lecture)</td><td>Tant que tu es connecté</td></tr>
       </table>
@@ -139,7 +142,7 @@
   <!-- ===================== ENGLISH ===================== -->
   <div data-lang="en">
     <h1>Cookie & Local Storage Policy</h1>
-    <p class="date">Last updated: December 19, 2026</p>
+    <p class="date">Last updated: December 25, 2026</p>
 
     <p>
       This page describes the trackers used by the PowerQuest <strong>web app</strong>. The iOS app
@@ -159,10 +162,13 @@
         <tr><td><code>pq_ad_consent</code></td><td>Local storage</td><td>Remember your ad choice</td><td>Until withdrawn</td></tr>
         <tr><td><code>pq_legalConsentAt</code></td><td>Local storage</td><td>Proof of legal consent (age, health)</td><td>Until account deletion</td></tr>
         <tr><td><code>pq_essai_web</code></td><td>Local storage</td><td>Keep the trial workout done without an account on the website (program, schedule, weights, workout) until the account is created, then erase it</td><td>Until the account is created or the site's data is cleared</td></tr>
+        <tr><td><code>pq_outil_seance</code></td><td>Local storage</td><td>Keep the workout prepared with the "Create a workout" tool, even without an account, until it is sent</td><td>Until sent or the site's data is cleared</td></tr>
+        <tr><td><code>pq_outil_compte</code></td><td>Session storage</td><td>Avoid counting the same visit twice on the pages made for coaches (shared counters, no identifier)</td><td>Until the tab is closed</td></tr>
         <tr><td><code>pq_plan_course_a_importer</code></td><td>Session storage</td><td>Remember the dated race plan chosen on the website while the account is being created</td><td>Until the import ends or the tab is closed</td></tr>
         <tr><td><code>pq_onboardingDone</code></td><td>Local storage</td><td>Avoid re-showing the welcome screen</td><td>Persistent</td></tr>
         <tr><td><code>pq_avertissementSecuriteVu</code>, <code>pq_avertissementSecuriteAReporter</code></td><td>Local storage</td><td>Avoid re-showing the health warning once accepted (and show it before the first workout of an account created as a coach)</td><td>Persistent</td></tr>
         <tr><td><code>pq_adFreeCached</code></td><td>Local storage</td><td>Remember your ad-free (subscriber) status so no ad is ever loaded at startup</td><td>While signed in</td></tr>
+        <tr><td>Other <code>pq_…</code> settings (theme, language, weight unit, display mode, tips already seen, workout in progress)</td><td>Local or session storage</td><td>Restore your settings and current workout, avoid re-showing a closed tip</td><td>Persistent or until the tab is closed</td></tr>
         <tr><td><code>pq_outbox_v1…</code></td><td>Local storage</td><td>Save your completed workouts offline until they can sync</td><td>Until synced</td></tr>
         <tr><td><code>pq_readCache…</code></td><td>Local storage</td><td>Show your data faster (read cache)</td><td>While signed in</td></tr>
       </table>
