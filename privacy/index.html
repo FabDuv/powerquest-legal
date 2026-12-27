@@ -70,7 +70,7 @@
   <!-- ===================== FRENCH ===================== -->
   <div data-lang="fr">
     <h1>Politique de confidentialité</h1>
-    <p class="date">Dernière mise à jour : 25 décembre 2026 · Version 2.8.2 (iOS + Web)</p>
+    <p class="date">Dernière mise à jour : 27 décembre 2026 · Version 2.8.3 (iOS + Web)</p>
 
     <p>
       PowerQuest (« l'Application », « le Service ») est une application de suivi
@@ -100,8 +100,13 @@
         <li>
           <strong>Compte</strong> : adresse e-mail et identifiant du fournisseur d'identité.
           La connexion se fait via <strong>Apple</strong> (Sign in with Apple — un identifiant
-          opaque unique, non lié à votre Apple ID) sur iOS, et via <strong>Google ou Apple</strong>
-          sur le web.
+          propre à nos services ; vous pouvez masquer votre e-mail) ou via <strong>Google</strong>
+          (sur le web et, à partir de la version 2.75, sur iPhone). Google nous transmet aussi votre
+          nom et l'adresse web de votre photo de profil ; Apple, à la première connexion seulement,
+          le nom que vous validez. Sur iPhone, ce nom remplit celui de votre profil s'il est vide ;
+          vous pouvez le modifier. Les autres utilisateurs ne le voient que si vous enregistrez votre
+          profil social avec ce nom. Nous n'affichons pas la photo de votre compte Google. Le nom et
+          l'adresse de la photo transmis par Google sont conservés avec votre compte et effacés avec lui.
         </li>
         <li>
           <strong>Profil</strong> : pseudo, nom affiché, emoji ou photo d'avatar, bio,
@@ -312,6 +317,7 @@
     <section>
       <h2>3. Finalités</h2>
       <ul>
+        <li>Créer votre compte et vous connecter (Apple ou Google)</li>
         <li>Fournir le service (synchronisation, historique, récapitulatif de séance)</li>
         <li>Mesurer distance, allure et vitesse d'une séance course/vélo via le GPS (traitement local)</li>
         <li>Synchroniser vos séances/plans avec une montre Garmin (si vous la connectez)</li>
@@ -337,7 +343,8 @@
       <ul>
         <li>
           <strong>Exécution du contrat (Art. 6(1)(b))</strong> : fourniture du service de base
-          (programmes, séances, synchronisation), mesure GPS de distance/allure (fonctionnalité que
+          (création de votre compte et connexion avec Apple ou Google, programmes, séances,
+          synchronisation), mesure GPS de distance/allure (fonctionnalité que
           vous déclenchez vous-même, traitement local), synchronisation montre Garmin.
         </li>
         <li>
@@ -396,7 +403,7 @@
         <li><strong>Supabase</strong> (infrastructure Amazon Web Services, région <strong>France / UE — Paris</strong>) — base de données, authentification, stockage</li>
         <li><strong>Vercel</strong> (US — Clauses Contractuelles Types) — hébergement de l'application web et de ces pages</li>
         <li><strong>Apple</strong> — Sign in with Apple, HealthKit (lecture locale), APNs (push), App Store et achats intégrés (abonnement — Apple agit en vendeur et encaisse le paiement)</li>
-        <li><strong>Google</strong> (Google Ireland Ltd / Google LLC) — connexion Google (web), publicité AdSense (web) / AdMob (iOS), gestion du consentement</li>
+        <li><strong>Google</strong> (Google Ireland Ltd / Google LLC) — connexion Google (web et iOS), publicité AdSense (web) / AdMob (iOS), gestion du consentement</li>
         <li><strong>Garmin</strong> (Garmin Ltd) — envoi de séances/plans vers votre montre et import des résultats, via l'app Garmin Connect Mobile installée sur votre appareil</li>
         <li><strong>Strava</strong> (Strava, Inc., États-Unis) — si vous connectez votre compte : nous lui transmettons uniquement ce qu'exige la connexion (jetons d'autorisation, identifiant d'athlète) et en recevons vos activités. Strava traite vos données en tant que responsable de traitement distinct, selon sa propre politique de confidentialité.</li>
         <li><strong>Sentry</strong> (iOS) — rapports d'erreurs et de performance, <strong>rattachés à votre identifiant de compte</strong> pour le diagnostic ; pendant l'essai sans compte, à un identifiant technique aléatoire de l'installation</li>
@@ -429,7 +436,7 @@
       </p>
       <p>Certains prestataires annexes peuvent traiter des données limitées en dehors de l'UE :</p>
       <ul>
-        <li><strong>Google</strong> (connexion Google, publicité AdSense) ;</li>
+        <li><strong>Google</strong> (connexion Google, publicité AdSense et AdMob) ;</li>
         <li><strong>Apple</strong> (Sign in with Apple, APNs) ;</li>
         <li><strong>Vercel</strong> (États-Unis) — diffusion de l'app web et journaux techniques ;</li>
         <li><strong>Garmin</strong> — la transmission de séances vers votre montre transite par l'app Garmin Connect Mobile ; Garmin peut traiter ces données hors UE selon ses propres conditions ;</li>
@@ -537,6 +544,11 @@
         notifiées dans l'app <strong>au moins 30 jours avant leur entrée en vigueur</strong>.
       </p>
       <p>
+        <strong>Version 2.8.3 (27 décembre 2026)</strong> : la connexion avec Google arrive aussi sur
+        iPhone, à partir de la version 2.75. Nous précisons ce que Google et Apple nous transmettent,
+        y compris ce que Google transmettait déjà sur le web, et ce que nous faisons de votre nom.
+      </p>
+      <p>
         <strong>Version 2.8.2 (25 décembre 2026)</strong> : liste complète des étapes comptées pendant
         l'essai sans compte et sur les pages du site destinées aux coachs. Ce sont toujours des totaux,
         sans identifiant.
@@ -590,7 +602,7 @@
   <!-- ===================== ENGLISH ===================== -->
   <div data-lang="en">
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: December 25, 2026 · Version 2.8.2 (iOS + Web)</p>
+    <p class="date">Last updated: December 27, 2026 · Version 2.8.3 (iOS + Web)</p>
 
     <p>
       PowerQuest ("the App", "the Service") is a training-tracking application available on
@@ -617,8 +629,13 @@
       <ul>
         <li>
           <strong>Account</strong>: email address and identity-provider identifier. Sign-in is via
-          <strong>Apple</strong> (Sign in with Apple — a unique opaque identifier, unrelated to your
-          Apple ID) on iOS, and via <strong>Google or Apple</strong> on the web.
+          <strong>Apple</strong> (Sign in with Apple — an identifier specific to our services; you can
+          hide your email) or via <strong>Google</strong> (on the web and, from version 2.75, on
+          iPhone). Google also sends us your name and the web address of your profile picture; Apple
+          sends, on first sign-in only, the name you confirm. On iPhone, this name fills in your
+          profile name if it is empty; you can change it. Other users only see it if you save your
+          social profile with that name. We do not display your Google account picture. The name and
+          picture address sent by Google are kept with your account and deleted with it.
         </li>
         <li>
           <strong>Profile</strong>: username, display name, emoji or photo avatar, bio,
@@ -813,6 +830,7 @@
     <section>
       <h2>3. Purposes</h2>
       <ul>
+        <li>Create your account and sign you in (Apple or Google)</li>
         <li>Provide the service (sync, history, session recap)</li>
         <li>Measure distance, pace and speed of a run/cycling session via GPS (local processing)</li>
         <li>Sync your sessions/plans with a Garmin watch (if you connect it)</li>
@@ -837,7 +855,8 @@
       <h2>4. Legal Basis (GDPR)</h2>
       <ul>
         <li>
-          <strong>Contract performance (Art. 6(1)(b))</strong>: core service delivery (programs,
+          <strong>Contract performance (Art. 6(1)(b))</strong>: core service delivery (creating your account and
+          signing in with Apple or Google, programs,
           sessions, sync), GPS distance/pace measurement (a feature you trigger yourself, processed
           locally), Garmin watch sync.
         </li>
@@ -896,7 +915,7 @@
         <li><strong>Supabase</strong> (Amazon Web Services infrastructure, <strong>France / EU — Paris</strong> region) — database, authentication, storage</li>
         <li><strong>Vercel</strong> (US — Standard Contractual Clauses) — hosting of the web app and these pages</li>
         <li><strong>Apple</strong> — Sign in with Apple, HealthKit (local read), APNs (push), App Store and in-app purchases (subscription — Apple acts as seller and collects payment)</li>
-        <li><strong>Google</strong> (Google Ireland Ltd / Google LLC) — Google sign-in (web), AdSense (web) / AdMob (iOS) advertising, consent management</li>
+        <li><strong>Google</strong> (Google Ireland Ltd / Google LLC) — Google sign-in (web and iOS), AdSense (web) / AdMob (iOS) advertising, consent management</li>
         <li><strong>Garmin</strong> (Garmin Ltd) — sending sessions/plans to your watch and importing results, via the Garmin Connect Mobile app on your device</li>
         <li><strong>Strava</strong> (Strava, Inc., United States) — if you connect your account: we only send it what the connection requires (authorisation tokens, athlete ID) and receive your activities from it. Strava processes your data as a separate controller, under its own privacy policy.</li>
         <li><strong>Sentry</strong> (iOS) — error and performance reports, <strong>linked to your account identifier</strong> for diagnostics; during the trial without an account, to a random technical identifier of the installation</li>
@@ -929,7 +948,7 @@
       </p>
       <p>Some ancillary processors may handle limited data outside the EU:</p>
       <ul>
-        <li><strong>Google</strong> (Google sign-in, AdSense advertising);</li>
+        <li><strong>Google</strong> (Google sign-in, AdSense and AdMob advertising);</li>
         <li><strong>Apple</strong> (Sign in with Apple, APNs);</li>
         <li><strong>Vercel</strong> (United States) — web app delivery and technical logs;</li>
         <li><strong>Garmin</strong> — sending sessions to your watch transits through the Garmin Connect Mobile app; Garmin may process this data outside the EU under its own terms;</li>
@@ -1032,6 +1051,11 @@
       <p>
         This policy may be updated. Significant changes will be notified inside the app
         <strong>at least 30 days before they take effect</strong>.
+      </p>
+      <p>
+        <strong>Version 2.8.3 (December 27, 2026)</strong>: Google sign-in is also coming to iPhone,
+        from version 2.75. We now state what Google and Apple send us, including what Google already
+        sent on the web, and what we do with your name.
       </p>
       <p>
         <strong>Version 2.8.2 (December 25, 2026)</strong>: full list of the steps counted during the
